@@ -526,7 +526,9 @@ Plots daily data collection status for **Surveys**, **Screen on/off**, **GPS**, 
 <p align="center"> 
 <img src="./Figures/DataCollectionTracks.png" width="500">
 </p>
-[[/figs/DataCollectionTracks.png|]]
+
+![image](/figs/DataCollectionTracks.png){width="500"}
+
 
 
 #### Group Results
