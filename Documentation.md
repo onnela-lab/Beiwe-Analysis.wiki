@@ -543,7 +543,7 @@ Reads processed RDS data files accelerometer_bursts.rds, gps_bursts.rds, acceler
 
 Among the 9 plots, 4 are plotting **Number of Busts Per Day**, **Average Frequency Per Burst**, **Average Duration per Burst Over Time**, and **Average Duration Between Bursts Over Time** over **Unique Daily Measurements**. Points of each subject’s records are shown in a unique color. One example of Number of Busts Per Day over Unique Daily Measurements with 3 patients’ GPS data is shown below: 
 
-[[/figs/ExampleDataCollectionPlot.png|figure here]]
+[[/figs/quality_unique_day_measurement.png|figure here]]
 
 For the other 5 plots, the x-axes are **Day**, and the y-axes are **Number of Bursts**, **Average Frequency Per Burst**, **Average Duration per Burst**, **Average Duration per Burst**, and **Overall Coverage**. One example of Number of Number of Busts Per Day over Day with 2 patients’ GPS data is shown below:
 
