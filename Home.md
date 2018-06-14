@@ -1,7 +1,7 @@
 
-# Running the Beiwe-Analysis code locally
+# Running Beiwe analysis code locally
 
-This documentation will demonstrate how to run Beiwe data analysis code locally and will also provide a brief introduction for each function.
+This documentation will demonstrate how to run Beiwe data analysis code locally and will also provide a brief introduction for each function. This documentation will be replaced in 2018.
 
 ## Table of Contents
 - [Environment Setup](#environment-setup) 
