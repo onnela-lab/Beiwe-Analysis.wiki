@@ -12,8 +12,7 @@ So far this has been an effort of Ian and Patrick, but we intend to include the 
     
 
 ## Overview
-![beiwe_analysis_overview](https://github.com/onnela-lab/Beiwe-Analysis/blob/master/Figures/beiwe_analysis_overview.png)
-[[/figs/beiwe_analysis_overview.png|ALT TEXT]]
+[[/figs/beiwe_analysis_overview.png|beiwe_analysis_overview]]
 
 ## Preprocessing
 Beiwe data comes in [standard formats](https://github.com/onnela-lab/beiwedata#data-overview), but requires processing before generating any insights.  This includes the most basic tasks, such as determining how much data you have, or its quality.  Also, our collaborators usually have separate data they would like to combine with Beiwe data.  It is not obvious how all of this should be done.
