@@ -78,7 +78,7 @@ The following steps explain how to install necessary packages including **Rcpp**
 	   output_filepath    = "/Users/OnnelaLab/output"
 	   root_filepath      = "/Users/OnnelaLab/"
 	   ```
-## Introduction to the functions involved in Beiwe-Analysis
+## Introduction to functions involved in Beiwe-Analysis (to be replaced by new code)
 ### Preprocessing
 
 #### surveys_preprocessing
