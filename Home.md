@@ -5,7 +5,7 @@ This documentation will demonstrate how to run Beiwe data analysis code locally 
 
 ## Table of Contents
 - [Environment Setup](#environment-setup) 
-- [Introduction to the functions involved in Beiwe-Analysis](#introduction-to-the-functions-involved-in-beiwe-analysis)
+- [Introduction to some functions involved in analyzing Beiwe data](#introduction-to-the-functions-involved-in-beiwe-analysis)
     - [Preprocessing](#preprocessing)
     - [Processing](#processing)
     - [Results](#results)
@@ -78,7 +78,7 @@ The following steps explain how to install necessary packages including **Rcpp**
 	   output_filepath    = "/Users/OnnelaLab/output"
 	   root_filepath      = "/Users/OnnelaLab/"
 	   ```
-## Introduction to functions involved in Beiwe-Analysis (to be replaced by new code)
+## Introduction to some functions involved in analyzing Beiwe data
 ### Preprocessing
 
 #### surveys_preprocessing
